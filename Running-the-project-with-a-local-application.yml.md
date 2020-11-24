@@ -1,0 +1,2 @@
+The commit Contains a Dummy application.yml. To actually run the project you will need to register an app with github, create a local variant of application.yml, in my case it is called application-local.yml, where "local" is the profile name. 
+In the IDE (in my case IntelliJ) give the VM Options -Dspring.profiles.active=local to run the local profile with your actual clientId and Secret. 
