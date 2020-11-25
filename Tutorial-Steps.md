@@ -5,4 +5,7 @@ I created a basic project with the web-dependency. I also added the jquery, boot
 Additionally I added spring-boot-starter-oauth2-client after registering my app with github. The client ID and secret will replace the dummyvalues that I run in a local application.yml. 
 
 ## [Adding link for login with github](https://github.com/JohanCederschiold/Oauth2_demo/commit/d1000bba06695cbb784a72df997a621777909f09)  
-We are creating a simple controller that returns the name. We also add logic to the webpage that determines what to display. We need to define antmatchers to allow entry to the webpage without authorization (since the content changes on login). 
+We are creating a simple controller that returns the name. We also add logic to the webpage that determines what to display. We need to define antmatchers to allow entry to the webpage without authorization (since the content changes on login).  
+
+## [Adding a button and logic for logging out](www.google.se)  
+In this section we are adding the possibility to log out. 
