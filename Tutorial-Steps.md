@@ -2,7 +2,8 @@
 
 I created a basic project with the web-dependency. I also added the jquery, bootstrap and webjars-locator-core dependencies for the appearance of the static webpage that is added under RESOURCES/STATIC.  
 
-Additionally I added spring-boot-starter-oauth2-client after registering my app with github. The client ID and secret will replace the dummyvalues that I run in a local application.yml. 
+Additionally I added spring-boot-starter-oauth2-client after registering my app with github. The client ID and secret will replace the dummyvalues that I run in a local application.yml.  
+Please note that final part of the url _needs to match the registration Id_ in application.yml which in this case is "**github**".  
 
 ## [Adding link for login with github](https://github.com/JohanCederschiold/Oauth2_demo/commit/d1000bba06695cbb784a72df997a621777909f09)  
 We are creating a simple controller that returns the name. We also add logic to the webpage that determines what to display. We need to define antmatchers to allow entry to the webpage without authorization (since the content changes on login).  
