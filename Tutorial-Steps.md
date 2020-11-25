@@ -9,4 +9,7 @@ We are creating a simple controller that returns the name. We also add logic to 
 
 ## [Adding a button and logic for logging out](https://github.com/JohanCederschiold/Oauth2_demo/commit/17ef7cfb66f4949aa3753cc390d6c552bc00bf80)  
 In this section we are adding the possibility to log out. 
-Spring has built-in support for a '/logout'-endpoint that will perform the necessary steps (clear cookies etc). Where are doing some configuration related to cookie handling that might not be required (or handles differently) with a higher level JS-framework. 
+Spring has built-in support for a '/logout'-endpoint that will perform the necessary steps (clear cookies etc). Where are doing some configuration related to cookie handling that might not be required (or handles differently) with a higher level JS-framework.   
+
+## [Add google as an Oauth2 alternative](https://github.com/JohanCederschiold/Oauth2_demo/commit/4a2bab1998f9f767d7315ff8a2a94cb55eee8bde)  
+Here we add google as a second alternative for logging in. You need to register an app with google to get the necessary credentials.  
