@@ -14,4 +14,4 @@ Spring has built-in support for a '/logout'-endpoint that will perform the neces
 
 ## [Add google as an Oauth2 alternative](https://github.com/JohanCederschiold/Oauth2_demo/commit/4a2bab1998f9f767d7315ff8a2a94cb55eee8bde)  
 Here we add google as a second alternative for logging in. You need to register an app with google to get the necessary credentials.  
-Please note that final part of the url _needs to match the registration Id_ in application.yml which in this case is "**google**" (line x).
+Please note that final part of the url _needs to match the registration Id_ in application.yml which in this case is "**google**" (line 9).
